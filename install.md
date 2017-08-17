@@ -2,8 +2,6 @@
 
 You must be a linux man for install it :), you may realize that.
 
-Master branch is not stable, has many errors. yes, I know, I have to create a develop branch :)
-
 Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
 
 Made using laravel 5.2
