@@ -25,6 +25,7 @@ sudo apt-get install mysql-server mysql-client memcached
 
 
 sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/fpm/conf.d/20-memcached.ini
+
 sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/cli/conf.d/20-memcached.ini
 
 # Reload php-fpm to include the new changes
@@ -64,6 +65,7 @@ in /etc/hosts
 install composer, run
 
 sudo curl -sS https://getcomposer.org/installer | php
+
 sudo mv composer.phar /usr/local/bin/composer
 
 
@@ -155,11 +157,13 @@ sudo service nginx restart
 create symlinks, ensure that are created 
 
 sudo ln -s /var/www/aroaden/public/assets /var/www/aroaden/storage/app/
+
 sudo ln -s /var/www/aroaden/storage/app /var/www/aroaden/public/
 
 change user, group, permissions
 
 sudo chmod -R 770 /var/www
+
 sudo chown -R www-data:www-data /var/www
 
 
@@ -175,11 +179,6 @@ php artisan db:seed --class=pacSeeder
 php artisan db:seed --class=empreTableSeeder
 
  
-
-sudo service php7.0-fpm restart
-sudo service nginx restart
-
-
 check your network interfaces config
 
 sudo ifconfig
@@ -214,17 +213,16 @@ in /etc/nginx/nginx.conf, Add the following line to http:
 
 client_max_body_size 100M;
 
-sudo service nginx restart
-
 
 in /etc/php/7.0/fpm/php.ini
 
 post_max_size = 100M
 upload_max_filesize = 100M
 
+
 sudo service php7.0-fpm restart
 
-
+sudo service nginx restart
 
 open firefox
 
