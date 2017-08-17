@@ -26,9 +26,6 @@ sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/fpm/conf.d/20-memc
 
 sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/cli/conf.d/20-memcached.ini
 
-# Reload php-fpm to include the new changes
-sudo service php7.0-fpm restart
-
  
 in /etc/php/7.0/fpm/php.ini
 
@@ -49,7 +46,9 @@ Create db aroaden
 set user, pass..
 
 DB_DATABASE=aroaden
+
 DB_USERNAME=aroaden
+
 DB_PASSWORD=aroaden
 
 
