@@ -25,8 +25,11 @@ sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/cli/conf.d/20-memc
  
 in /etc/php/7.0/fpm/php.ini
 
+--------------------------------------
+
 cgi.fix_pathinfo=0
 
+--------------------------------------
 
 
 create a db
@@ -54,10 +57,13 @@ DB_PASSWORD=aroaden
 
 in /etc/hosts
 
+--------------------------------------
+
 127.0.0.1   localhost
 
 127.0.0.1   aroaden.lo
 
+--------------------------------------
 
 install composer, run
 
@@ -79,6 +85,8 @@ uncompress it in /var/www/aroaden
 
 
 create .env file in /var/www/aroaden/, edit if you needed
+
+--------------------------------------
 
 APP_ENV=local
 
@@ -118,7 +126,7 @@ MAIL_PASSWORD=null
 
 MAIL_ENCRYPTION=null
 
-
+--------------------------------------
 
 intall composer deps
 
@@ -129,6 +137,8 @@ sudo composer install
 
 
 in /etc/nginx/sites-enabled/default
+
+--------------------------------------
 
 server {
 
@@ -161,6 +171,7 @@ server {
     }
 }
 
+--------------------------------------
 
 
 sudo service nginx restart
@@ -182,6 +193,8 @@ sudo chown -R www-data:www-data /var/www
 
 run in /var/www/aroaden/
 
+--------------------------------------
+
 php artisan migrate
 
 php artisan db:seed --class=UsersTableSeeder
@@ -190,16 +203,24 @@ php artisan db:seed --class=pacSeeder
 
 php artisan db:seed --class=empreTableSeeder
 
+--------------------------------------
  
 check your network interfaces config
+
+--------------------------------------
 
 sudo ifconfig
 
 sudo ip addr show
 
+--------------------------------------
+
 I think with that is enough, localhost
 
+--------------------------------------
+
 ~$ sudo ip addr
+
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default 
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
     inet 127.0.0.1/8 scope host lo
@@ -207,30 +228,46 @@ I think with that is enough, localhost
     inet6 ::1/128 scope host 
        valid_lft forever preferred_lft forever
 
+--------------------------------------
 
 
 if it's not, replace ip's... if it's needed
 
 in /etc/network/interfaces
 
+--------------------------------------
+
 auto ens160
+
 iface ens160 inet static
+
 address 192.168.100.21
+
 netmask 255.255.252.0
+
 gateway 192.168.100.254
+
 dns-nameservers 192.168.100.235
 
+--------------------------------------
 
 in /etc/nginx/nginx.conf, Add the following line to http:
 
+--------------------------------------
+
 client_max_body_size 100M;
 
+--------------------------------------
 
 in /etc/php/7.0/fpm/php.ini
 
+--------------------------------------
+
 post_max_size = 100M
+
 upload_max_filesize = 100M
 
+--------------------------------------
 
 sudo service php7.0-fpm restart
 
