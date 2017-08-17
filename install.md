@@ -131,6 +131,7 @@ sudo composer install
 in /etc/nginx/sites-enabled/default
 
 server {
+
     listen 80;
     
     root /var/www/aroaden/public;
