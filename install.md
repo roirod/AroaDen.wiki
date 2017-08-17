@@ -36,8 +36,11 @@ i use mysql-workbench
 sudo apt-get install mysql-workbench
 
 Create db aroaden
+
            'charset'   => 'utf8mb4',
+
             'collation' => 'utf8mb4_unicode_ci',
+
 
 set user, pass..
 
@@ -78,27 +81,41 @@ uncompress it in /var/www/aroaden
 create .env file in /var/www/aroaden/, edit if you needed
 
 APP_ENV=local
+
 APP_DEBUG=true
+
 APP_KEY=UIGoiyhhIOioGI
 
 APP_URL=http://aroaden.lo/
+
 APP_TIMEZONE=Europe/London
 
 DB_CONNECTION=mysql
+
 DB_HOST=127.0.0.1
+
 DB_DATABASE=aroaden
+
 DB_USERNAME=aroaden
+
 DB_PASSWORD=aroaden
 
 CACHE_DRIVER=memcached
+
 SESSION_DRIVER=memcached
+
 QUEUE_DRIVER=sync
 
 MAIL_DRIVER=smtp
+
 MAIL_HOST=mailtrap.io
+
 MAIL_PORT=2525
+
 MAIL_USERNAME=null
+
 MAIL_PASSWORD=null
+
 MAIL_ENCRYPTION=null
 
 
