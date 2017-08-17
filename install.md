@@ -11,11 +11,7 @@ sudo add-apt-repository ppa:ondrej/php
 
 sudo apt-get update
 
-sudo apt-get install -y tmux curl wget \
-    nginx \
-    php7.0-fpm \
-    php7.0-cli php7.0-curl php7.0-gd \
-    php7.0-intl php7.0-mysql 
+sudo apt-get install -y tmux curl wget nginx php7.0-fpm php7.0-cli php7.0-curl php7.0-gd php7.0-intl php7.0-mysql 
 
 sudo apt-get install -y php-memcached php7.0-mcrypt php7.0-xml 
 
