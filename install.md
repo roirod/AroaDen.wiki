@@ -1,10 +1,10 @@
 
 
-## You must be a linux man for install it :), you may realize that.
+###  You must be a linux man for install it :), you may realize that.
 
-## Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
+###  Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
 
-## Made using laravel 5.2
+###  Made using laravel 5.2
 
 --------------------------------------
 
