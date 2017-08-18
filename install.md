@@ -6,23 +6,24 @@
 
 ###  Made using laravel 5.2
 
+
 run in terminal:
 
 --------------------------------------
 
-sudo apt-get update
+	sudo apt-get update
 
-sudo add-apt-repository ppa:ondrej/php
+	sudo add-apt-repository ppa:ondrej/php
 
-sudo apt-get update
+	sudo apt-get update
 
-sudo apt-get install -y tmux curl wget nginx php7.0-fpm php7.0-cli php7.0-curl 
+	sudo apt-get install -y tmux curl wget nginx php7.0-fpm php7.0-cli php7.0-curl 
 
-sudo apt-get install -y php7.0-gd php7.0-intl php7.0-mysql 
+	sudo apt-get install -y php7.0-gd php7.0-intl php7.0-mysql 
 
-sudo apt-get install -y php-memcached php7.0-mcrypt php7.0-xml 
+	sudo apt-get install -y php-memcached php7.0-mcrypt php7.0-xml 
 
-sudo apt-get install mysql-server mysql-client memcached
+	sudo apt-get install mysql-server mysql-client memcached
 
 --------------------------------------
 
