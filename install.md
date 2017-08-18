@@ -6,6 +6,8 @@
 
 ###  Made using laravel 5.2
 
+run in terminal:
+
 --------------------------------------
 
 sudo apt-get update
@@ -67,10 +69,15 @@ php7.0-xml
 --------------------------------------
 
 
+run in terminal:
+
+--------------------------------------
+
 sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/fpm/conf.d/20-memcached.ini
 
 sudo ln -s /etc/php/mods-available/memcached.ini /etc/php/7.0/cli/conf.d/20-memcached.ini
 
+--------------------------------------
  
 in /etc/php/7.0/fpm/php.ini
 
@@ -114,12 +121,17 @@ in /etc/hosts
 
 --------------------------------------
 
-install composer, run
+install composer
+
+run in terminal:
+
+--------------------------------------
 
 sudo curl -sS https://getcomposer.org/installer | php
 
 sudo mv composer.phar /usr/local/bin/composer
 
+--------------------------------------
 
 create folder aroaden in route /var/www/
 
@@ -177,12 +189,15 @@ MAIL_ENCRYPTION=null
 
 --------------------------------------
 
-intall composer deps
+intall composer deps. run in /var/www/aroaden
 
-run in /var/www/aroaden
+run in terminal:
+
+--------------------------------------
 
 sudo composer install
 
+--------------------------------------
 
 
 in /etc/nginx/sites-enabled/default
@@ -223,10 +238,17 @@ server {
 --------------------------------------
 
 
+run in terminal:
+
+--------------------------------------
+
 sudo service nginx restart
 
+--------------------------------------
 
-create symlinks, ensure that are created 
+create symlinks, ensure that are create. run in terminal:
+
+--------------------------------------
 
 sudo ln -s /var/www/aroaden/public/assets /var/www/aroaden/storage/app/
 
@@ -238,9 +260,10 @@ sudo chmod -R 770 /var/www
 
 sudo chown -R www-data:www-data /var/www
 
+--------------------------------------
 
 
-run in /var/www/aroaden/
+run in /var/www/aroaden/. run in terminal:
 
 --------------------------------------
 
@@ -254,17 +277,7 @@ php artisan db:seed --class=empreTableSeeder
 
 --------------------------------------
  
-check your network interfaces config
-
---------------------------------------
-
-sudo ifconfig
-
-sudo ip addr show
-
---------------------------------------
-
-I think with that is enough, localhost
+check your network interfaces config. I think with that is enough, localhost. run in terminal:
 
 --------------------------------------
 
@@ -280,9 +293,7 @@ I think with that is enough, localhost
 --------------------------------------
 
 
-if it's not, replace ip's... if it's needed
-
-in /etc/network/interfaces
+if it's not, replace ip's... if it's needed. in /etc/network/interfaces
 
 --------------------------------------
 
@@ -300,7 +311,7 @@ dns-nameservers 192.168.100.235
 
 --------------------------------------
 
-in /etc/nginx/nginx.conf, Add the following line to http:
+in /etc/nginx/nginx.conf, Add the following line to http section:
 
 --------------------------------------
 
@@ -318,13 +329,17 @@ upload_max_filesize = 100M
 
 --------------------------------------
 
+run in terminal:
+
+--------------------------------------
+
 sudo service php7.0-fpm restart
 
 sudo service nginx restart
 
-open firefox
+--------------------------------------
 
-aroaden.lo
+open firefox, url: http://aroaden.lo
 
 usuario: admin
 
