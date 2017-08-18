@@ -1,21 +1,28 @@
 
 
-You must be a linux man for install it :), you may realize that.
+## ### ## You must be a linux man for install it :), you may realize that.
 
-Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
+## ### ## Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
 
-Made using laravel 5.2
+## ### ## Made using laravel 5.2
+
+--------------------------------------
 
 sudo apt-get update
+
 sudo add-apt-repository ppa:ondrej/php
 
 sudo apt-get update
 
-sudo apt-get install -y tmux curl wget nginx php7.0-fpm php7.0-cli php7.0-curl php7.0-gd php7.0-intl php7.0-mysql 
+sudo apt-get install -y tmux curl wget nginx php7.0-fpm php7.0-cli php7.0-curl 
+
+sudo apt-get install -y php7.0-gd php7.0-intl php7.0-mysql 
 
 sudo apt-get install -y php-memcached php7.0-mcrypt php7.0-xml 
 
 sudo apt-get install mysql-server mysql-client memcached
+
+--------------------------------------
 
 install these packages
 
