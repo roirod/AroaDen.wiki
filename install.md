@@ -2,9 +2,9 @@
 
 ###  You must be a linux man for install it :), you may realize that.
 
-###  Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
+Working on lemp stack, ubuntu 15.10, nginx, mysql, php, firefox 47.
 
-###  Made using laravel 5.2
+Made using laravel 5.2
 
 
 run in terminal:
@@ -84,22 +84,18 @@ in /etc/php/7.0/fpm/php.ini
 
 --------------------------------------
 
-cgi.fix_pathinfo=0
+    cgi.fix_pathinfo=0
 
 --------------------------------------
 
 
-create a db
+create a db. i use mysql-workbench
 
-i use mysql-workbench
+Create db aroaden. 
 
-sudo apt-get install mysql-workbench
+     charset   => utf8mb4
 
-Create db aroaden
-
-           'charset'   => 'utf8mb4',
-
-            'collation' => 'utf8mb4_unicode_ci',
+     collation => utf8mb4_unicode_ci
 
 
 set user, pass..
