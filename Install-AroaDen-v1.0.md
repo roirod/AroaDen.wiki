@@ -106,7 +106,18 @@ DB_USERNAME=aroaden
 
 DB_PASSWORD=aroaden
 
+--------------------------------------
 
+run in terminal:
+
+--------------------------------------
+
+CREATE USER 'aroaden'@'localhost' IDENTIFIED BY 'aroaden';
+
+ 	
+GRANT ALL PRIVILEGES ON aroaden.* TO 'aroaden'@'localhost';
+
+--------------------------------------
 
 in /etc/hosts
 
