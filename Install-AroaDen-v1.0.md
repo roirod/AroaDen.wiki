@@ -108,7 +108,7 @@ DB_PASSWORD=aroaden
 
 --------------------------------------
 
-run in terminal:
+ensure this, aroaden user permissions on aroaden db:
 
 --------------------------------------
 
