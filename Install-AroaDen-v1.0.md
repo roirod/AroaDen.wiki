@@ -230,6 +230,14 @@ in /etc/nginx/sites-enabled/default
 
 --------------------------------------
 
+run in terminal:
+
+--------------------------------------
+
+	sudo ln -s /etc/nginx/sites-available/aroaden /etc/nginx/sites-enabled
+
+--------------------------------------
+
 
 run in terminal:
 
