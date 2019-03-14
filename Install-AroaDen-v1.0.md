@@ -343,6 +343,19 @@ in /etc/php/7.0/fpm/php.ini
 
 	upload_max_filesize = 100M
 
+
+
+
+--------------------------------------
+
+
+run in /var/www/aroaden/. run in terminal:
+
+--------------------------------------
+
+php artisan key:generate
+
+
 --------------------------------------
 
 run in terminal:
