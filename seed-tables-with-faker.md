@@ -1,5 +1,4 @@
-
-
+in my case is:
 run in /var/www/aroaden/. run in terminal:
 
     php artisan db:seed --class=PatientsSeeder
