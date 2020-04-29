@@ -7,14 +7,11 @@ Made using laravel 5.5
 
 run in terminal:
 
---------------------------------------
+  sudo apt-get update
 
-sudo apt-get update
+  sudo apt-get install mariadb-server mariadb-client
 
-sudo apt-get install mariadb-server mariadb-client
-
-sudo mysql_secure_installation
---------------------------------------
+  sudo mysql_secure_installation
 
 When prompted, answer the questions below by following the guide.
 
@@ -29,15 +26,13 @@ When prompted, answer the questions below by following the guide.
 
 Restart MariaDB server
 
-sudo systemctl restart mariadb.service
+  sudo systemctl restart mariadb.service
 
 install packages
 
---------------------------------------
+  sudo apt install php-fpm php-common php-mbstring php-xmlrpc php-soap php-gd php-xml php-intl php-mysql php-cli php-zip php-curl 
 
-sudo apt install php-fpm php-common php-mbstring php-xmlrpc php-soap php-gd php-xml php-intl php-mysql php-cli php-zip php-curl 
-
-sudo apt install nginx
+  sudo apt install nginx
 
 --------------------------------------
 
@@ -45,7 +40,7 @@ run in terminal:
 
 --------------------------------------
 
-php -v
+  php -v
 
 --------------------------------------
 
@@ -57,27 +52,20 @@ PHP 7.2.15-0ubuntu0.18.10.1 (cli) (built: Feb  8 2019 14:54:22) ( NTS )
 in /etc/php/7.2/fpm/php.ini
 
 --------------------------------------
-
-cgi.fix_pathinfo=0
-
-file_uploads = On
-
-allow_url_fopen = On
-
-memory_limit = 256M
-
-upload_max_filesize = 100M
-
-post_max_size = 100M
-
-max_execution_time = 360
+  cgi.fix_pathinfo=0
+  file_uploads = On
+  allow_url_fopen = On
+  memory_limit = 256M
+  upload_max_filesize = 100M
+  post_max_size = 100M
+  max_execution_time = 360
 
 --------------------------------------
 
 
 Restart Nginx
 
-sudo systemctl restart nginx.service
+  sudo systemctl restart nginx.service
 
 
 create a db. i use mysql-workbench
@@ -85,17 +73,14 @@ create a db. i use mysql-workbench
 Create db aroaden. 
 
      charset   => utf8mb4
-
      collation => utf8mb4_unicode_ci
 
 
 set user, pass..
 
-DB_DATABASE=aroaden
-
-DB_USERNAME=aroaden
-
-DB_PASSWORD=aroaden
+  DB_DATABASE=aroaden
+  DB_USERNAME=aroaden
+  DB_PASSWORD=aroaden
 
 --------------------------------------
 
@@ -115,7 +100,6 @@ in /etc/hosts
 --------------------------------------
 
 	127.0.0.1   localhost
-
 	127.0.0.1   aroaden.lo
 
 --------------------------------------
@@ -146,50 +130,29 @@ create .env file in /var/www/aroaden/, edit if you needed
 
 --------------------------------------
 
-APP_ENV=local
+  APP_ENV=local
+  APP_DEBUG=true
+  APP_KEY=
+  APP_URL=http://aroaden.lo/
+  APP_TIMEZONE=Europe/London
+  DB_CONNECTION=mysql
+  DB_HOST=127.0.0.1
+  DB_DATABASE=aroaden
+  DB_USERNAME=aroaden
+  DB_PASSWORD=aroaden
+  CACHE_DRIVER=file
+  SESSION_DRIVER=file
+  QUEUE_DRIVER=sync
+  MAIL_DRIVER=smtp
+  MAIL_HOST=mailtrap.io
+  MAIL_PORT=2525
+  MAIL_USERNAME=null
+  MAIL_PASSWORD=null
+  MAIL_ENCRYPTION=null
 
-APP_DEBUG=true
-
-APP_KEY=
-
-APP_URL=http://aroaden.lo/
-
-APP_TIMEZONE=Europe/London
-
-DB_CONNECTION=mysql
-
-DB_HOST=127.0.0.1
-
-DB_DATABASE=aroaden
-
-DB_USERNAME=aroaden
-
-DB_PASSWORD=aroaden
-
-CACHE_DRIVER=file
-
-SESSION_DRIVER=file
-
-QUEUE_DRIVER=sync
-
-MAIL_DRIVER=smtp
-
-MAIL_HOST=mailtrap.io
-
-MAIL_PORT=2525
-
-MAIL_USERNAME=null
-
-MAIL_PASSWORD=null
-
-MAIL_ENCRYPTION=null
-
-
-REDIS_SERVER_IS_ON=false
-
-CREATE_DEFAULT_USERS=true
-
-CREATE_SYMLINKS=true
+  REDIS_SERVER_IS_ON=false
+  CREATE_DEFAULT_USERS=true
+  CREATE_SYMLINKS=true
 
 --------------------------------------
 
@@ -206,7 +169,7 @@ in /etc/nginx/sites-enabled/aroaden
 
 --------------------------------------
 
-server {
+  server {
 
     listen 80;
     
@@ -229,7 +192,7 @@ server {
         fastcgi_intercept_errors on;
         fastcgi_pass unix:/var/run/php/php7.2-fpm.sock;
     }
-}
+  }
 
 --------------------------------------
 
@@ -292,15 +255,10 @@ if it's not, replace ip's... if it's needed. in /etc/network/interfaces
 --------------------------------------
 
 	auto ens160
-
 	iface ens160 inet static
-
 	address 192.168.100.21
-
 	netmask 255.255.252.0
-
 	gateway 192.168.100.254
-
 	dns-nameservers 192.168.100.235
 
 --------------------------------------
@@ -318,11 +276,7 @@ in /etc/php/7.0/fpm/php.ini
 --------------------------------------
 
 	post_max_size = 100M
-
 	upload_max_filesize = 100M
-
-
-
 
 --------------------------------------
 
@@ -331,9 +285,9 @@ run in /var/www/aroaden/. run in terminal:
 
 --------------------------------------
 
-php artisan migrate
+  php artisan migrate
 
-php artisan key:generate
+  php artisan key:generate
 
 
 --------------------------------------
@@ -350,6 +304,6 @@ run in terminal:
 
 open firefox, url: http://aroaden.lo
 
-usuario: admin
+  usuario: admin
 
-contraseña: admin
+  contraseña: admin
