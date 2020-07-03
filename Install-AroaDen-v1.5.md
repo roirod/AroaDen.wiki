@@ -1,6 +1,6 @@
 You must be a linux man for install it :), you may realize that.
 
-Working on lemp stack, ubuntu 18.10, nginx, mysql, php, firefox 65.
+Working on lemp stack, ubuntu 18.10, nginx, mariadb, php, firefox 65.
 
 Made using laravel 5.5
 
